@@ -6,6 +6,12 @@ test('isValidLink when pass valid youtube link then return true', () => {
   expect(isValid).toBe(true)
 })
 
+test('isValidLink when pass valid youtube link with - in id then return true', () => {
+  const isValid = isValidLink('https://youtu.be/-rugMs1shyA?is=BPTysg8zB8oyY3bn');
+
+  expect(isValid).toBe(true)
+})
+
 test('isValidLink when pass valid youtu.be link then return true', () => {
   const isValid = isValidLink('https://www.youtu.be/jmKRgqWGrWc');
 

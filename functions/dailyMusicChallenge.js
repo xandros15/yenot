@@ -1,7 +1,7 @@
 const ALLOWED_URLS = [
   ['youtube.com', /\/watch/, 'v'],
   ['m.youtube.com', /\/watch/, 'v'],
-  ['youtu.be', /\/\w+/],
+  ['youtu.be', /\/[\w-]+/],
   ['youtube-nocookie.com', /\/embed\/\w+/,],
   ['animethemes.moe', /\/anime\/.+/,],
   ['music.youtube.com', /\/watch/, 'v'],
